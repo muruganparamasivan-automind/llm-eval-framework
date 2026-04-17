@@ -1,0 +1,40 @@
+[
+  {
+    "prompt": "What is retrieval-augmented generation (RAG)?",
+    "context": "Retrieval-Augmented Generation (RAG) is an AI architecture that combines a retrieval system with a language model generator. Instead of relying solely on the model's training data, RAG first retrieves relevant documents from a knowledge base, then uses those documents as context for the language model to generate a grounded, accurate response. RAG was introduced by Meta AI researchers in 2020 and has become a standard approach for building enterprise knowledge systems.",
+    "ground_truth": "RAG combines retrieval from a knowledge base with language model generation to produce grounded, accurate responses."
+  },
+  {
+    "prompt": "Explain the difference between supervised and unsupervised learning.",
+    "context": "Supervised learning uses labeled training data where each input has a corresponding correct output. The model learns to map inputs to outputs. Examples: classification, regression. Unsupervised learning finds patterns in unlabeled data without predefined outputs. Examples: clustering, dimensionality reduction.",
+    "ground_truth": "Supervised learning uses labeled data with known outputs; unsupervised learning finds patterns in unlabeled data."
+  },
+  {
+    "prompt": "What are the main benefits of using Docker containers?",
+    "context": "Docker containers provide: (1) Consistency across environments — applications run the same way in development, testing, and production. (2) Isolation — each container has its own filesystem and process space. (3) Portability — containers run on any machine with Docker installed. (4) Efficiency — containers share the host OS kernel, using less memory than virtual machines. (5) Fast startup — containers start in milliseconds vs minutes for VMs.",
+    "ground_truth": "Docker provides environment consistency, process isolation, portability, resource efficiency, and fast startup times."
+  },
+  {
+    "prompt": "How does the transformer attention mechanism work?",
+    "context": "The transformer attention mechanism computes relationships between all tokens in a sequence simultaneously. It uses three matrices: Query (Q), Key (K), and Value (V). Attention scores are computed as softmax(QK^T / sqrt(d_k)) * V, where d_k is the dimension of keys. This allows each token to attend to all other tokens, capturing long-range dependencies. Multi-head attention runs this process in parallel with different learned projections.",
+    "ground_truth": "Transformer attention computes Q, K, V matrices and scores via softmax(QK^T/sqrt(d_k))*V, enabling tokens to attend to all others simultaneously."
+  },
+  {
+    "prompt": "What is the capital of Australia?",
+    "ground_truth": "Canberra is the capital of Australia."
+  },
+  {
+    "prompt": "Write a Python function to check if a string is a palindrome.",
+    "ground_truth": "def is_palindrome(s): return s == s[::-1]"
+  },
+  {
+    "prompt": "What are the SOLID principles in software engineering?",
+    "context": "SOLID is an acronym for five object-oriented design principles: S - Single Responsibility: a class should have one reason to change. O - Open/Closed: open for extension, closed for modification. L - Liskov Substitution: subtypes must be substitutable for base types. I - Interface Segregation: clients should not depend on interfaces they don't use. D - Dependency Inversion: depend on abstractions, not concretions.",
+    "ground_truth": "SOLID: Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, Dependency Inversion."
+  },
+  {
+    "prompt": "Explain gradient descent in machine learning.",
+    "context": "Gradient descent is an optimization algorithm used to minimize a loss function. It iteratively adjusts model parameters by moving in the direction opposite to the gradient of the loss. The learning rate controls step size. Variants include: Stochastic Gradient Descent (SGD) using one sample at a time, Mini-batch GD using small batches, and Adam optimizer combining momentum and adaptive learning rates.",
+    "ground_truth": "Gradient descent minimizes loss by iteratively updating parameters opposite to the gradient direction, with variants like SGD, mini-batch GD, and Adam."
+  }
+]
